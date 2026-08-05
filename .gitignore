@@ -1,0 +1,21 @@
+# Credentials — never commit these
+*.p8
+.env
+.env.*
+
+# Generated metadata tree (source/*.md is the only editable truth)
+metadata/
+
+# Screenshot working directories
+raw/
+upload/
+*.dmg
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# macOS
+.DS_Store
