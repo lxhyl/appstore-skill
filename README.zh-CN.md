@@ -117,14 +117,14 @@ badminton,tennis,rally
 
 ## 安全须知
 
-- **`asc metadata push` 不带 `--dry-run` 会直接写生产**（`--confirm` 只在 `--allow-deletes` 时才必需）
+- **`asc metadata push` 不带 `--dry-run` 会直接写生产**（`--confirm` 仅在 `--allow-deletes` 或 `--review-dir` 时才必需）
 - **永远不要用 `--allow-deletes`** —— 它会把每一个本地没有、远端存在的 locale 规划为删除
 - `.p8` 权限设为 600，且 `.p8` / `.env` 必须 git-ignore（本仓库 `.gitignore` 已包含）
 - 提交审核是对外动作，跑 `asc publish appstore --submit` 前先跟人确认
 
 ## 验证状态
 
-**2026-08 对 asc 2.0.0 验证。** 每个 reference 文件末尾都有各自的验证声明。
+**2026-08 对 asc 2.0.0 与 3.5.0 双版本验证** —— 两者的 flag 表面和 canonical metadata schema 完全一致。每个 reference 文件末尾都有各自的验证声明。
 
 需要注意的时效性差异：
 

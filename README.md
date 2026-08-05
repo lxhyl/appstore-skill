@@ -117,14 +117,14 @@ The character count in the heading is an annotation for humans; the parser ignor
 
 ## Safety
 
-- **`asc metadata push` without `--dry-run` writes production immediately** (`--confirm` is only required with `--allow-deletes`)
+- **`asc metadata push` without `--dry-run` writes production immediately** (`--confirm` is required only with `--allow-deletes` or `--review-dir`)
 - **Never pass `--allow-deletes`** — it plans every remote locale you don't have locally as a delete
 - Keep `.p8` at mode 600, and git-ignore `.p8` and `.env` (this repo's `.gitignore` already does)
 - Submitting for review is outward-facing. Ask a human before running `asc publish appstore --submit`
 
 ## Verification status
 
-**Verified 2026-08 against asc 2.0.0.** Each reference file carries its own verification note.
+**Verified 2026-08 against asc 2.0.0 and 3.5.0** — the flag surface and the canonical metadata schema are identical on both. Each reference file carries its own verification note.
 
 These age at different rates, and the difference matters:
 

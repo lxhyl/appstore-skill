@@ -72,7 +72,7 @@ asc metadata push --app $APP --app-info <APP_INFO_ID> --version 1.2.2 --dir meta
 ```
 
 - `--app-info` takes the **App Info ID value**, not a boolean. Without it, name and subtitle are not pushed.
-- **No `--dry-run` = it writes production.** `--confirm` is only needed with `--allow-deletes`.
+- **No `--dry-run` = it writes production.** `--confirm` is needed only with `--allow-deletes` or `--review-dir` (asc 3.x: apply only after verifying metadata review artifacts in that directory).
 - **Never `--allow-deletes`.** It plans every remote locale missing locally as a delete.
 - Omitted fields are no-ops, they do not delete.
 - The version constant in the generator is the **ASC version record string** (`asc versions list`), not the binary's `MARKETING_VERSION`. Bump it per release.
@@ -102,7 +102,7 @@ Every added, changed, or removed displayed string is all-locales work, in every 
 
 ---
 
-*Verified 2026-08 against asc 2.0.0. The canonical JSON shape here matches `asc metadata init`
+*Verified 2026-08 against asc 2.0.0 and 3.5.0 (identical on both). The canonical JSON shape here matches `asc metadata init`
 output exactly; `asc metadata validate` decodes strictly and rejects unknown keys, so re-run
 `asc metadata init --dir /tmp/probe --version 1.0.0 --locale en-US` after a CLI upgrade to see
 whether Apple's field set has moved. Character limits are Apple's and change rarely, but they

@@ -8,7 +8,7 @@ Five stages, each independently re-runnable:
 seed → capture (simctl) → composite (bezel + caption) → stage per locale → upload → verify
 ```
 
-> **Before hand-rolling this, check what `asc` already does.** As of asc 2.0.0 the CLI ships
+> **Before hand-rolling this, check what `asc` already does.** As of asc 3.5.0 the CLI ships
 > an `[experimental]` version of most of this pipeline: `asc screenshots run / capture /
 > frame / list-frame-devices / review-generate / review-open / review-approve / plan / apply`.
 > `review-generate` in particular is the HTML approval page described in §4. The pipeline
@@ -127,5 +127,5 @@ Wrap every ASC read in a retry — a single transient miss otherwise reads as a 
 
 ---
 
-*Verified 2026-08 against asc 2.0.0. Flag names and the `[experimental]` set move between
+*Verified 2026-08 against asc 2.0.0 and 3.5.0 (identical on both). Flag names and the `[experimental]` set move between
 releases — `asc screenshots -h` is the authority, not this file.*

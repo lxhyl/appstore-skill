@@ -84,6 +84,6 @@ Submitting is outward-facing. Ask the user before running it.
 
 ---
 
-*Verified 2026-08 against asc 2.0.0 and the App Store Review Guidelines as of that date.
+*Verified 2026-08 against asc 3.5.0 and the App Store Review Guidelines as of that date.
 Guideline numbering and Apple's trademark list both change — re-read 5.2.5 before treating the
 denylist here as complete.*

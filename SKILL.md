@@ -23,7 +23,7 @@ A release is not one thing. It is three, each with its truth in a different plac
 
 ## Four standing rules
 
-1. **`--dry-run` before every write.** `asc metadata push` without `--dry-run` writes production immediately (`--confirm` is only required with `--allow-deletes`). **Never pass `--allow-deletes`** — it plans every remote locale you don't have locally as a delete.
+1. **`--dry-run` before every write.** `asc metadata push` without `--dry-run` writes production immediately (`--confirm` is required only with `--allow-deletes` or `--review-dir`). **Never pass `--allow-deletes`** — it plans every remote locale you don't have locally as a delete.
 2. **Verify by machine, not by eye.** Character limits by lint, screenshots by checksum, every push by reading back. Counts prove nothing: a set inherited from the previous version has exactly the right number of files.
 3. **`asc <cmd> --help` is the only authority.** Don't write flags from memory — `--app-info` takes an App Info **ID value**, not a boolean, and that assumption cost a run. `asc search <term>` finds commands and examples.
 4. **A review round-trip is 24–48h.** Every check that can run locally runs before submission, not after.
@@ -32,7 +32,7 @@ A release is not one thing. It is three, each with its truth in a different plac
 
 `asc` ≥ 2.0.0 (`brew install asc`, MIT, <https://asccli.sh>), Xcode command line tools for the
 simulator/build steps, Python ≥ 3.10 for the scripts. **Everything here was verified against
-asc 2.0.0 in 2026-08** — flags move between releases, so standing rule 3 above is not optional.
+asc 2.0.0 and 3.5.0 in 2026-08** — flags move between releases, so standing rule 3 above is not optional.
 
 The CLI ships its own docs and skill pack: `asc install-skills` installs Rork's official pack
 globally, `asc init` drops helper docs in a repo, `asc docs` reads the embedded guides. This
